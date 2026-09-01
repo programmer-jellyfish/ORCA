@@ -36,9 +36,9 @@ same numbers, so the app never breaks.
 ## Stack
 
 - **Backend:** Python + Flask
-- **Frontend:** Plain HTML, CSS, vanilla JavaScript (no frameworks)
+- **Frontend:** Plain HTML, CSS, JavaScript
 - **Conversational layer:** Google Gemini API (explanation only)
-- **Persistence:** Supabase PostgreSQL (optional, fails soft)
+- **Persistence:** Supabase PostgreSQL 
 - **Weather data:** Open-Meteo Weather API
 - **Marine data:** Open-Meteo Marine API
 
