@@ -1,0 +1,65 @@
+{
+  "zones": {
+    "A": {
+      "name": "Zone A \u2014 Chennai Coastal Waters",
+      "lat": 12.95,
+      "lon": 80.35,
+      "chlorophyll_mg_m3": 1.4,
+      "description": "Moderate-depth coastal waters with generally stable wind and swell patterns."
+    },
+    "B": {
+      "name": "Zone B \u2014 Offshore Deep Waters",
+      "lat": 13.35,
+      "lon": 80.55,
+      "chlorophyll_mg_m3": 2.8,
+      "description": "Nutrient-rich offshore zone with strong upwelling but higher wind and swell exposure."
+    },
+    "C": {
+      "name": "Zone C \u2014 Southern Coastal Belt",
+      "lat": 12.55,
+      "lon": 80.25,
+      "chlorophyll_mg_m3": 0.9,
+      "description": "Sheltered southern coastal belt with calmer seas but lower biological activity."
+    }
+  },
+  "fallback_weather": {
+    "A": {
+      "wind_speed_kmh": 14.0,
+      "wind_gusts_kmh": 20.0,
+      "precipitation_probability": 10.0,
+      "precipitation_mm": 0.0
+    },
+    "B": {
+      "wind_speed_kmh": 32.0,
+      "wind_gusts_kmh": 48.0,
+      "precipitation_probability": 35.0,
+      "precipitation_mm": 2.1
+    },
+    "C": {
+      "wind_speed_kmh": 18.0,
+      "wind_gusts_kmh": 26.0,
+      "precipitation_probability": 15.0,
+      "precipitation_mm": 0.2
+    }
+  },
+  "fallback_marine": {
+    "A": {
+      "wave_height_m": 0.9,
+      "wave_period_s": 7.0,
+      "swell_wave_height_m": 0.6,
+      "sea_surface_temperature_c": 28.2
+    },
+    "B": {
+      "wave_height_m": 2.6,
+      "wave_period_s": 11.0,
+      "swell_wave_height_m": 1.8,
+      "sea_surface_temperature_c": 29.4
+    },
+    "C": {
+      "wave_height_m": 1.1,
+      "wave_period_s": 6.5,
+      "swell_wave_height_m": 0.7,
+      "sea_surface_temperature_c": 27.6
+    }
+  }
+}
